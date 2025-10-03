@@ -1,0 +1,6 @@
+com\college\complaintportal\component\IdGenerator.class
+com\college\complaintportal\service\ComplaintService.class
+com\college\complaintportal\service\InMemoryComplaintService.class
+com\college\complaintportal\model\Complaint.class
+com\college\complaintportal\ComplaintPortalApplication.class
+com\college\complaintportal\controller\ComplaintController.class
